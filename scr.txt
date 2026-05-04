@@ -1,0 +1,9 @@
+prog.bin my_swap.bin 16 16 8 8 8 6 32 64
+load 0     # Page 0 (TEXT)
+load 8     # Page 1 (TEXT)
+load 16    # Page 2 (DATA)
+load 24    # Page 3 (DATA)
+load 8     # Page 1 - TLB Hit
+load 32    # Page 4 (BSS)
+load 40
+print tlb

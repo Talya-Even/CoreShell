@@ -1,0 +1,6 @@
+prog.bin swapfile 32 32 16 32 8 16 128 128
+store 40 A
+load 40
+load 8
+store 8
+store 80 C

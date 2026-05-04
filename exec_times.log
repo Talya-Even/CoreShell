@@ -1,0 +1,24 @@
+ls
+ : 0.00159 sec
+ls
+ : 0.00159 sec
+rm
+ : 0.00118 sec
+echo 2 : 0.01358 sec
+ls : 0.00393 sec 
+echo 3 : 0.00379 sec 
+ls : 0.00590 sec 
+echo 1 : 0.00428 sec 
+clear : 0.10223 sec 
+clear : 0.03589 sec 
+valgrind --leak-check=full --track-origins=yes ./main dangerous_commands.txt exec_times.log : 494.08858 sec 
+clear : 0.00405 sec 
+echo hello : 0.00376 sec 
+ls : 0.04391 sec 
+ls : 0.06029 sec 
+echo : 0.06416 sec 
+clear : 0.06723 sec 
+clear : 0.08901 sec 
+clear : 0.11983 sec 
+clear : 0.04307 sec 
+clear : 0.04965 sec 
